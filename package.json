@@ -17,7 +17,7 @@
 	"homepage": "https://github.com/vietthedev/hagezi-to-nextdns",
 	"devDependencies": {
 		"@biomejs/biome": "2.6.10",
-		"lefthook": "2.3.1"
+		"lefthook": "2.3.2"
 	},
 	"engines": {
 		"node": "26.15.0"
