@@ -12,7 +12,6 @@ crashlytics2.l.google.com
 crashlyticsreports-pa.googleapis.com
 crashsight.qq.com
 crashsight.wetest.net
-diagnostics.googleapis.com
 embrace.io
 errorception.com
 events.backtrace.io
@@ -24,7 +23,6 @@ in.appcenter.ms
 ingest.appcenter.ms
 instabug.com
 notifier-configs.airbrake.io
-ph.trackjs.com
 ping.rollbar.com
 raygun.io
 sentry-cdn.com
